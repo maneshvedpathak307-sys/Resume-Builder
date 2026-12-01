@@ -6,6 +6,12 @@ Users can register, log in, enter their personal and professional information, s
 
 ---
 
+## 🌐 Live Project
+
+[Resume Builder](https://mv-resumebuilder.vercel.app)
+
+---
+
 ## 🚀 Project Overview
 
 The Resume Builder provides an easy-to-use interface for creating professional resumes without requiring any design skills.
